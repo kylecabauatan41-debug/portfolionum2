@@ -295,13 +295,13 @@ p {
     letter-spacing: 2px;
   }
 
-  .about-row {
+  .abtrow {
     flex-direction: column-reverse;
     gap: 20px;
     text-align: justify;
   }
 
-  .profile {
+  .pfp {
     width: 140px;
     height: 140px;
   }
@@ -338,4 +338,5 @@ p {
     font-size: 12px;
     padding: 10px 0;
   }
+   
 }
