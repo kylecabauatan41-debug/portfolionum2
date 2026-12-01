@@ -16,6 +16,8 @@ body {
   display: flex;
   flex-direction: column;
   padding: 0 5%;
+  height: 100vh;
+  height: 100dvh; 
 }
  
 .background {
@@ -241,13 +243,26 @@ p {
 }
 
 @media (max-width: 700px) {
+
+  .app {
+    padding: 0 4%;
+  }
+
+  /* Nav */
   nav {
     flex-direction: column;
-    gap: 10px;
+    gap: 6px;
+    padding: 14px 0;
   }
 
   nav .logo {
-    font-size: 24px;
+    font-size: 22px;
+  }
+
+  nav div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   nav button {
@@ -256,39 +271,71 @@ p {
   }
 
   .panel {
-    padding: 28px 22px;
+    padding: 28px 18px;
     border-radius: 20px;
-    justify-content: flex-start; 
+    justify-content: flex-start;
+    text-align: center;
   }
 
   h1 {
-    font-size: 38px;
+    font-size: 36px;
   }
 
   h2 {
-    font-size: 22px;
+    font-size: 21px;
   }
 
   p {
-    font-size: 17px;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .greeting {
+    font-size: 12px;
+    letter-spacing: 2px;
   }
 
   .about-row {
-    flex-direction: column;
-    gap: 30px;
+    flex-direction: column-reverse;
+    gap: 20px;
+    text-align: justify;
   }
 
   .profile {
-    width: 180px;
-    height: 180px;
+    width: 140px;
+    height: 140px;
+  }
+
+  .project {
+    text-align: left;
+    padding: 16px;
+  }
+
+  .project h3 {
+    font-size: 18px;
+  }
+
+  .project p {
+    font-size: 15px;
+  }
+
+  .chip {
+    font-size: 15px;
+    padding: 8px 16px;
   }
 
   .socials {
-    gap: 24px;
+    gap: 22px;
     flex-wrap: wrap;
   }
 
   .socials a {
-    font-size: 32px;
+    font-size: 30px;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 12px;
+    padding: 10px 0;
   }
 }
