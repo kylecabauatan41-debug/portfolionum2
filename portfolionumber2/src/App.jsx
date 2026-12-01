@@ -60,7 +60,8 @@ function App() {
        </p>
 
       <p className="slide delay3">
-              I've also got plenty of interest outside technology and codes
+              I've also got plenty of interest outside technology and codes, I like playing valorant
+              and L4D2 while I've also enjoyed drawing and have gotten into serious reading recently.
        </p>
 
        <p className="slide delay4">
@@ -86,7 +87,7 @@ function App() {
       
       <div className="project slide delay4">
         <h3>C# Simon Says</h3>
-        <p>Simon says game themed with Among us.</p>
+        <p>Simon says game themed with Among us coded purely on C#.</p>
             </div>
 
       <div className="project slide delay5">
@@ -121,7 +122,7 @@ function App() {
            </a>
            <a href="https://www.instagram.com/amorrri_/" target="_blank" rel="noreferrer">
            <FaInstagram />
-          </a>
+       </a>
            <a href="https://x.com/KusoCre" target="_blank" rel="noreferrer">
           <FaXTwitter />
           </a>

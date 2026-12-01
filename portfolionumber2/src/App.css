@@ -239,3 +239,56 @@ p {
   font-size: 20px;
   color: #ccc;
 }
+
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav .logo {
+    font-size: 24px;
+  }
+
+  nav button {
+    font-size: 15px;
+    padding: 6px 10px;
+  }
+
+  .panel {
+    padding: 28px 22px;
+    border-radius: 20px;
+    justify-content: flex-start; 
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 17px;
+  }
+
+  .about-row {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .profile {
+    width: 180px;
+    height: 180px;
+  }
+
+  .socials {
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .socials a {
+    font-size: 32px;
+  }
+}
